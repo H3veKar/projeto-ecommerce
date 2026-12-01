@@ -70,7 +70,7 @@ GET http://localhost:8080/api/pedidos/1
 ########################################################
 # 8) PAGAR O PEDIDO VIA PIX
 ########################################################
-POST http://localhost:8080/api/pedidos/1/pagar/pix
+POST http://localhost:8080/pagamentos/1/pix
 Content-Type: application/json
 
 {
@@ -82,11 +82,11 @@ Content-Type: application/json
 ########################################################
 # 9) PAGAR VIA CARTÃO DE CRÉDITO
 ########################################################
-POST http://localhost:8080/api/pedidos/1/pagar/cartao/credito?numero=123123
+POST http://localhost:8080/pagamentos/1/cartao/credito?numeroCartao=123123
 
 ###
 
 ########################################################
 # 10) PAGAR VIA CARTÃO DE DÉBITO
 ########################################################
-POST http://localhost:8080/api/pedidos/1/pagar/cartao/debito?numero=555666
+POST http://localhost:8080/pagamentos/1/cartao/debito?numeroCartao=555666
